@@ -128,7 +128,6 @@ namespace Netcode.Transports.Facepunch
 
                 connectionManager?.Close();
                 socketManager?.Close();
-                SteamClient.Shutdown();
             }
             catch (Exception e)
             {
